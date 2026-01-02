@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile Card</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e75caf, #a29bfe);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+
+        .card {
+            background: #ffffff;
+            width: 350px;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            position: relative;
+            text-align: center;
+            transition: transform 0.4s ease, box-shadow 0.3s ease;
+        }
+
+
+        .card:hover {
+            transform: translateY(-12px) scale(1.04);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        }
+
+
+        #profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid #6c5ce7;
+            object-fit: cover;
+            position: absolute;
+            top: -65px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        h2 {
+            margin-top: 80px;
+            color: #2d3436;
+            font-size: 26px;
+            font-weight: 600;
+        }
+
+        p {
+            color: #636e72;
+            font-size: 15px;
+        }
+
+        .info-box {
+            margin-top: 15px;
+            background: #f1f2f6;
+            padding: 12px;
+            border-radius: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 12px 25px;
+            background: #6c5ce7;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #4b32c3;
+        }
+
+        .btn:active {
+            transform: scale(0.96);
+        }
+
+        .btn:focus {
+            outline: 2px dashed #4b32c3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <img id="profile-img" src="456.jpeg" alt="Student Photo" />
+        <h2>Greya Mahant</h2>
+        <p>B.TECH Student | Tech Enthusiast</p>
+
+        <div class="info-box">
+            <p><strong>College:</strong>Rungta International Skills University</p>
+            <p><strong>Year:</strong> 1st Year</p>
+            <p><strong>Skills:</strong> HTML, CSS, JavaScript</p>
+        </div>
+
+        <a href="#" class="btn">Contact</a>
+    </div>
+</body>
+
+</html>

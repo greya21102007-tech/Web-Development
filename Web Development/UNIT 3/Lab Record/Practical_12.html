@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Practical with User Input</title>
+</head>
+<body>
+
+<h3>Conditional Statements & Loops (User Input)</h3>
+
+<label>Enter Marks:</label>
+<input type="number" id="marks"><br><br>
+
+<label>Enter a Number for Loop:</label>
+<input type="number" id="num"><br><br>
+
+<button onclick="runProgram()">Submit</button>
+
+<p id="output"></p>
+
+<script>
+function runProgram() {
+    let result = "";
+
+    // ===== USER INPUT =====
+    let marks = Number(document.getElementById("marks").value);
+    let n = Number(document.getElementById("num").value);
+
+    // ===== Conditional Statement =====
+    if (marks >= 40) {
+        result += "Result: Pass<br>";
+    } else {
+        result += "Result: Fail<br>";
+    }
+
+    // ===== For Loop =====
+    result += "<br>For Loop:<br>";
+    for (let i = 1; i <= n; i++) {
+        result += i + " ";
+    }
+
+    // ===== While Loop =====
+    result += "<br><br>While Loop:<br>";
+    let j = 1;
+    while (j <= n) {
+        result += j + " ";
+        j++;
+    }
+
+    // ===== Do-While Loop =====
+    result += "<br><br>Do-While Loop:<br>";
+    let k = 1;
+    do {
+        result += k + " ";
+        k++;
+    } while (k <= n);
+
+    document.getElementById("output").innerHTML = result;
+}
+</script>
+
+</body>
+</html>

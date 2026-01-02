@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS User Input, Functions & Scope</title>
+</head>
+<body>
+
+<h3>Functions & Scope Demo</h3>
+
+<label>Enter a number:</label>
+<input type="number" id="num"><br><br>
+
+<button onclick="mainFunction()">Submit</button>
+
+<p id="output"></p>
+
+<script>
+    // ===== Global variable using var =====
+    var globalMessage = "This is a global var variable";
+
+    // ===== User-defined function =====
+    function mainFunction() {
+        let result = "";
+
+        // USER INPUT
+        let name = document.getElementById("name").value;
+        let number = Number(document.getElementById("num").value);
+
+        // ----- Conditional using user input -----
+        if (number > 0) {
+            result += "Number is Positive<br>";
+        } else {
+            result += "Number is Zero or Negative<br>";
+        }
+
+        // ----- var scope -----
+        if (true) {
+            var a = n
